@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="219" rx="10" fill="#111a12" stroke="#29382a" stroke-opacity="0.55"/>
+  <g transform="translate(20, 16)">
+    <rect x="0.5" y="0.5" width="819" height="34" rx="6" fill="#1e2e1f" stroke="#29382a"/>
+    <text x="14" y="21" fill="#9cc78a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700">$</text>
+    <text x="28" y="21" fill="#a2b19b" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">SH · REBUILD AND PREVIEW OAKFALL.APP LOCALLY</text>
+    <rect x="691.5" y="6.5" width="116" height="21" rx="10.5" fill="#18241a" stroke="#29382a"/>
+    <text x="749.5" y="20.5" text-anchor="middle" fill="#9fd4a6" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="600">PYTHON 3 STDLIB</text>
+    <text x="14" y="61" fill="#9cc78a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">$</text>
+    <text x="30" y="61" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#e6eee0" font-weight="600">python3</tspan><tspan fill="#e6eee0">&#160;</tspan><tspan fill="#9cc78a">hack/build-site.py</tspan></text>
+    <text x="14" y="85" fill="#9fd4a6" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700">✓</text>
+    <text x="30" y="85" fill="#9fd4a6" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" xml:space="preserve">writes&#160;index,&#160;features,&#160;gall,&#160;pricing,&#160;download,&#160;faq.html</text>
+    <line x1="14" y1="94.5" x2="806" y2="94.5" stroke="#29382a" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="14" y="119" fill="#9cc78a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">$</text>
+    <text x="30" y="119" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12.5" xml:space="preserve"><tspan fill="#e6eee0" font-weight="600">python3</tspan><tspan fill="#e6eee0">&#160;</tspan><tspan fill="#7eb89a">-m</tspan><tspan fill="#e6eee0">&#160;</tspan><tspan fill="#e6eee0">http.server</tspan><tspan fill="#e6eee0">&#160;</tspan><tspan fill="#e6eee0">8000</tspan></text>
+    <text x="14" y="143" fill="#9cc78a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" font-weight="700">·</text>
+    <text x="30" y="143" fill="#9cc78a" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" xml:space="preserve">preview&#160;at&#160;http://localhost:8000&#160;before&#160;git&#160;commit&#160;-s</text>
+    <line x1="0" y1="156.5" x2="820" y2="156.5" stroke="#29382a" stroke-width="1"/>
+    <text x="14" y="178" fill="#798c73" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.4">SESSION 1 — REGENERATE STATIC PAGES AND PREVIEW OVER LOCAL HTTP</text>
+  </g>
+</svg>
