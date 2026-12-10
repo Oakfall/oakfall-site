@@ -17,11 +17,29 @@
     "amber": "#c9b97a",
     "coral": "#d99284"
   },
+  "light_palette": "warm-paper",
+  "light_palette_overrides": {
+    "bg": "#f1f4ec",
+    "card": "#fafcf7",
+    "subcard": "#e6ece0",
+    "chip": "#e1ead9",
+    "border": "#d5ddcd",
+    "border_light": "#b9c5b0",
+    "fg": "#1c261b",
+    "muted": "#4c5948",
+    "dim": "#525f4e",
+    "cyan": "#2f6a3f",
+    "blue": "#3b6654",
+    "violet": "#3a6338",
+    "teal": "#2a5d3b",
+    "amber": "#735912",
+    "coral": "#9c3a2e"
+  },
   "attribution": false,
   "divider": true,
   "hero": {
     "wordmark": "oakfall.app",
-    "eyebrow": "PUBLIC WEBSITE  \u00b7  BRAND KIT",
+    "eyebrow": "PUBLIC WEBSITE  ·  BRAND KIT",
     "mark": {
       "svg_file": "../oakfall-mark.svg",
       "fill": "#e6eee0",
@@ -65,7 +83,7 @@
       },
       "right": {
         "title": "PAGES",
-        "sub": "oakfall.app"
+        "sub": "live site"
       },
       "status": "python3 hack/build-site.py",
       "status_accent": "teal"
@@ -95,7 +113,7 @@
   ],
   "cards": [
     {
-      "eyebrow": "GENERATOR  \u00b7  GITHUB PAGES",
+      "eyebrow": "GENERATOR  ·  GITHUB PAGES",
       "title": "Static Pages & Assets",
       "accent": "cyan",
       "url": "#updating-the-site",
@@ -103,10 +121,10 @@
         "Generates index, features, gall, pricing, download,",
         "and FAQ pages with shared Moss CSS and scripts."
       ],
-      "footer": "HACK/BUILD-SITE.PY  \u00b7  CNAME"
+      "footer": "HACK/BUILD-SITE.PY  ·  CNAME"
     },
     {
-      "eyebrow": "IDENTITY  \u00b7  VOICE & TYPE",
+      "eyebrow": "IDENTITY  ·  VOICE & TYPE",
       "title": "Oakfall Brand Kit",
       "accent": "teal",
       "url": "brand/README.md",
@@ -114,7 +132,110 @@
         "Documents Moss colours, Newsreader / Plus Jakarta",
         "type, Gall leaf assets, and plain-verb voice rules."
       ],
-      "footer": "BRAND/README.MD  \u00b7  NO ORANGE-AND-BLACK"
+      "footer": "BRAND/README.MD  ·  NO ORANGE-AND-BLACK"
     }
-  ]
+  ],
+  "blocks": {
+    "site-pipeline": {
+      "type": "diagram",
+      "variant": "schematic",
+      "title": "STATIC SITE BUILD & PUBLISH FLOW",
+      "caption": "FIG 1 — EDIT HACK/BUILD-SITE.PY OR ASSETS/, GENERATE STATIC HTML, PUSH TO MAIN",
+      "nodes": [
+        {
+          "title": "BUILD-SITE.PY",
+          "sub1": "page blocks",
+          "sub2": "hack/faq-body.html",
+          "accent": "cyan",
+          "arrow_label": "RENDER"
+        },
+        {
+          "title": "MOSS ASSETS",
+          "sub1": "site.css + site.js",
+          "sub2": "shots + brand/",
+          "accent": "teal",
+          "arrow_label": "BUNDLE"
+        },
+        {
+          "title": "STATIC HTML",
+          "sub1": "6 generated pages",
+          "sub2": "preview/ + CNAME",
+          "accent": "violet",
+          "highlight": true,
+          "arrow_label": "PUSH"
+        },
+        {
+          "title": "GITHUB PAGES",
+          "sub1": "oakfall.app",
+          "sub2": "auto-deploy",
+          "accent": "blue"
+        }
+      ],
+      "status": "do not hand-edit generated .html files · keep CNAME intact",
+      "status_accent": "teal"
+    },
+    "site-pages-table": {
+      "type": "table",
+      "variant": "spec",
+      "caption": "TABLE 1 — REPOSITORY SURFACE · SOURCE VS GENERATED ARTIFACTS",
+      "columns": [
+        { "label": "Path", "style": "mono" },
+        { "label": "Role", "style": "sans" },
+        { "label": "Rule", "align": "right", "style": "status" }
+      ],
+      "rows": [
+        [
+          { "text": "index..faq.html", "sub": "6 root pages" },
+          "Generated landing, features, gall, pricing, download, FAQ",
+          { "text": "GENERATED", "accent": "cyan", "badge": true }
+        ],
+        [
+          { "text": "assets/site.{css,js}", "sub": "plus assets/shots/" },
+          "Shared Moss styles, theme toggle, Gall guide, desk shots",
+          { "text": "SOURCE", "accent": "teal", "badge": true }
+        ],
+        [
+          { "text": "preview/index.html", "sub": "oakfall.app/preview" },
+          "In-browser desk preview copied from the app preview build",
+          { "text": "COPIED BUILD", "accent": "blue" }
+        ],
+        [
+          { "text": "brand/", "sub": "brand/README.md" },
+          "Logo SVGs, Moss colours, typography, social preview, voice",
+          { "text": "BRAND KIT", "accent": "teal" }
+        ],
+        [
+          { "text": "CNAME", "sub": "oakfall.app" },
+          "Custom domain binding for GitHub Pages hosting",
+          { "text": "DO NOT DELETE", "accent": "coral", "badge": true }
+        ]
+      ]
+    },
+    "site-build-cli": {
+      "type": "code",
+      "variant": "terminal",
+      "title": "sh · rebuild and preview oakfall.app locally",
+      "status": "PYTHON 3 STDLIB",
+      "status_accent": "teal",
+      "caption": "SESSION 1 — REGENERATE STATIC PAGES AND PREVIEW OVER LOCAL HTTP",
+      "copy_fallback": true,
+      "entries": [
+        { "kind": "cmd", "text": "python3 hack/build-site.py" },
+        { "kind": "out", "marker": "✓", "accent": "teal", "text": "writes index, features, gall, pricing, download, faq.html" },
+        { "kind": "sep" },
+        { "kind": "cmd", "text": "python3 -m http.server 8000" },
+        { "kind": "out", "marker": "·", "accent": "cyan", "text": "preview at http://localhost:8000 before git commit -s" }
+      ]
+    },
+    "site-brand-callout": {
+      "type": "callout",
+      "variant": "rule",
+      "kind": "note",
+      "badge": "MOSS BRAND RULES",
+      "title": "Green-tinted paper, deep moss action, light by default — no orange-and-black",
+      "lines": "Wordmark is Plus Jakarta Sans 700 with Gall as the first l in every layout, paired with forest-green dark mode on the toggle and plain-verb sentence-case voice.",
+      "cta": "BRAND GUIDE ↗",
+      "url": "brand/README.md"
+    }
+  }
 }
